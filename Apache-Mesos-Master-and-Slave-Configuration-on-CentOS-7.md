@@ -1,6 +1,6 @@
 # Step 1: Create a new VM in VCloud.
 Create a mem (Mesos master) and mes (Mesos slave) server(s) using CMX/CAF 3.x Server Base Image Centos 7 V1 (Note - there is no specific Mesos template) template on Vcloud, use 'a1-dev-nnnYYY' for Dev. For QA use 'a1-qa-nnnYYY' public template for both.
-Also use CMX/CAF 3.x Server Base Image Centos 7 V1 for External and Internal HAProxy
+Also use template Base Image for Centos 7 to create virtual machine in any cloud.
 Use following puppet master: 
 a1-dev-pms002cmx.lab.lynx-connected.com
 Use following puppet environment:
