@@ -3,8 +3,9 @@ Create a mem (Mesos master) and mes (Mesos slave) server(s) using CMX/CAF 3.x Se
 
 Also use template Base Image for Centos 7 to create virtual machine in any cloud.
 Use following puppet master that has been set-up for this.
-Before you power on the virtual machine, bump up the CPUs to 8 and memory to 16GB add a disk with 32GB. And add the csv file 
-a1-dev-mem963-config.csv for a master node and change the csv name according to the VM name. 
+Before you power on the virtual machine, bump up the CPUs to 8 and memory to 16GB add a disk with 32GB. 
+
+And add the csv file a1-dev-mem963-config.csv for a master node and change the csv name according to the VM name. 
 Also in this config file ensure the zookeeper parameter has the master node ip address.
 a1-dev-mes963f-config.csv for a slave node and change the name according to the VM name. 
 Also in this config file ensure  the zookeeper, masterNodeIp parameters has the master node ip address, masterNodeFqdn has master's fully qualified domain name and mesosSlaveAttributes has the required Constraint Label.
@@ -12,8 +13,8 @@ Verify all other parameters value to ensure the required values are present and/
 
 # Step 2: Verify the the mesos master and slave nodes using the below URLs:
 mesos console: http://a1-dev-mem963.lab.lynx-connected.com:5050/#/  and marathon UI: http://a1-dev-mem963.lab.lynx-connected.com:8080/ui/#/apps
-# Step 3: Power on the VM and login as root. And run the below command to puppet the node against the environment where the puppet code resides.
-Puppet the node
+
+# Step 3: Power on the VM and login as root. And run the below command to puppet the node against the environment where the puppet code resides. Puppet the node
  
 puppet agent -t -v --environment=Caf_Identity_Management
  
